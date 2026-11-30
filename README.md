@@ -1,32 +1,27 @@
-# Community Apps Starter Template
+# Unraid Community Apps
 
-Use this repository as a GitHub template when you want a clean starting point for a new Community Apps submission repository.
+Unraid Community Apps templates for apps maintained by [Alex Swensen](https://github.com/AlexSwensen).
 
-## Quick Start
+## Apps
 
-1. Click **Use this template** on GitHub and create your own repository.
-2. Replace the placeholder values in `ca_profile.xml`, `templates/example-app.xml`, and `plugins/example-plugin.xml`.
-3. Replace `icon.svg` with your own repository icon, or update `ca_profile.xml` to point at a hosted icon you control.
-4. Keep one XML file per Docker app under `templates/`.
-5. Keep one XML wrapper per plugin under `plugins/`.
-6. Delete the example files you do not need.
-7. Commit and push your repository.
-8. Run **Validate** and **Scan** in the Community Apps submit flow: `/submit`.
+| App | Description | Project |
+| --- | --- | --- |
+| [Sheafly](templates/sheafly.xml) | Notion-style notes app with cloud sync, offline support (PWA), and instant full-text search | [AlexSwensen/sheafly](https://github.com/AlexSwensen/sheafly) |
+| [Shortlink](templates/shortlink.xml) | URL shortener with an admin dashboard, QR code generation, and scan analytics | [AlexSwensen/shortlink](https://github.com/AlexSwensen/shortlink) |
 
-## Starter Files
+## Repository Layout
 
-- `README.md`: onboarding notes for whoever maintains the repository.
-- `LICENSE`: starter MIT license text. Replace the placeholder copyright line.
-- `.gitignore`: keeps common OS junk out of the repo.
-- `icon.svg`: starter repository icon referenced by `ca_profile.xml`.
-- `ca_profile.xml`: repository overview and support metadata shown in Community Apps.
-- `templates/example-app.xml`: starter Docker application template.
-- `plugins/example-plugin.xml`: starter plugin wrapper.
+- `ca_profile.xml`: repository overview and metadata shown in Community Apps.
+- `templates/`: one XML template per Docker app.
+- `plugins/`: one XML wrapper per plugin (none yet).
 
-## Submission Notes
+## Adding a New App
 
-- Keep `ca_profile.xml` in the repository root.
-- Every Docker app entry needs a `<Repository>` tag.
-- Every plugin entry needs a `<PluginURL>` tag.
-- Keep each template's `TemplateURL` pointed at the raw GitHub URL for that exact XML file.
-- Use an OSI-approved license before submitting.
+1. Add a new XML template under `templates/`, one file per app.
+2. Point the template's `TemplateURL` at the raw GitHub URL for that exact file, e.g. `https://raw.githubusercontent.com/AlexSwensen/unraid-community-apps/main/templates/<app>.xml`.
+3. Mention the app in `ca_profile.xml` and the table above.
+4. Commit and push.
+
+## Support
+
+Open an issue on the app's own repository (linked in the table above).
